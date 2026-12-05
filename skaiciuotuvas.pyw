@@ -9,7 +9,7 @@ getcontext().prec = 28
 THEMES = {
     "light": {
         "SURFACE_PAGE": "#fffdf9", "SURFACE_RAISED": "#ffffff", "SURFACE_SUNKEN": "#f0eeea",
-        "SURFACE_BLUSH": "#faeee7", "SURFACE_INVERSE": "#181824",
+        "SURFACE_BLUSH": "#faeee7", "SURFACE_INVERSE": "#15803d",   # žalia (buvo #181824)
         "INK": "#181825", "INK_SECONDARY": "#59575c", "INK_MUTED": "#8e8da0",
         "INK_INVERSE": "#ffffff",
     },
